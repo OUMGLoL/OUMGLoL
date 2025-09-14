@@ -1,4 +1,8 @@
-## Hi there 👋
+# Hi there 👋
+## About me:
+- I've just started learning about coding.
+- I aim to master Python at the end of this year.
+- Help is much appreciated!
 
 <!--
 **OUMGLoL/OUMGLoL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
